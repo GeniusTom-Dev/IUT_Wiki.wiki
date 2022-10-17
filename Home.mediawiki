@@ -22,4 +22,17 @@ Welcome to the wiki_valorant wiki!
  | Donnée 3A || Donnée 3B || Donnée 3C
  |}
 
+# Commencer chaque ligne
+# avec un [[Wikipedia:Number_sign|dièse]] (#).
+## Plus de dièses donnent des niveaux en plus
+### et encore plus, plus de niveaux ...
+# Le saut de ligne <br />ne change pas le niveau.
+### Mais le saut d'un niveau crée un espace vide.
+# Une ligne vide
+
+# met fin à la liste en cours et en débute une nouvelle.
+Tout autre début de ligne met fin à la liste.
+
+<nowiki>#</nowiki> utilise les balises <code>nowiki</code> pour afficher un littéral (#) au début d'une ligne sans l'interpréter comme une liste numérotée.
+
 [[Agents|Liste des agents ici]]
