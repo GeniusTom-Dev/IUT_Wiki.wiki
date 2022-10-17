@@ -1,6 +1,8 @@
 
 Welcome to the wiki_valorant wiki!
 
+#Salut
+
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/logo.png]]
 
 [[Agents|Liste des agents ici]]
