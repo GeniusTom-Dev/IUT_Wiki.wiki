@@ -5,6 +5,8 @@ Welcome to the wiki_valorant wiki!
 
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/logo.png]]
 
+[[Fichier:https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/logo.png|vignette|alt=Un ruban de pellicule de film déroulé.|Une pellicule.]]
+
 {| class="wikitable alternance centre"
  |+ Titre
  |----
