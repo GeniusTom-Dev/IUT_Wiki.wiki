@@ -1,4 +1,4 @@
 
 Welcome to the wiki_valorant wiki!
 
-[[Agents|Salut mec]]
+[[Agents|Liste des agents ici]]
