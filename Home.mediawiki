@@ -3,6 +3,6 @@ Welcome to the wiki_valorant wiki!
 
 
 
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/logo.png|500px]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/logo.png|center|100px|légende]]
 
 [[Agents|Liste des agents ici]]
