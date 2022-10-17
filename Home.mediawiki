@@ -3,7 +3,7 @@ Welcome to the wiki_valorant wiki!
 
 ==Salut==
 
-<div style="display:flex; jsutify-content:center; align-items:center; width:50%; heigth:50%;">
+<div style="display:flex; justify-content:center; align-items:center; width:50%; heigth:50%;">
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/logo.png]]
 </div>
 
