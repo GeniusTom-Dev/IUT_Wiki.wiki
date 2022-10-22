@@ -1,5 +1,5 @@
 
-==''Bienvenue dans le Guide Valorant !''==
+=='''Bienvenue dans le Guide Valorant !'''==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/logo.png]]
 
 ==Présentation==
