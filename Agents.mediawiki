@@ -26,6 +26,6 @@ Originaire du cœur du Mexique, Reyna est une experte des combats singuliers qui
 Le Japonais Yoru perce des trous dans la réalité pour s'infiltrer derrière les lignes ennemies sans se faire repérer. En faisant preuve d'autant de ruse que d'agressivité, il prend ses cibles par surprise avant qu'elles n'aient le temps de se retourner.
 
 ==Neon==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/neon.png]]            '''DUELLISTE'''
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/neon.png]]__'''DUELLISTE'''
 
 L'agent philippin, Neon, s'élance vers l'avant à une vitesse fulgurante, libérant de grosses décharges de radiance biomagnétique générées frénétiquement par son corps. Elle se lance à la poursuite des ennemis qui n'ont pas le temps de s'y préparer et les élimine aussi vite que l'éclair.
