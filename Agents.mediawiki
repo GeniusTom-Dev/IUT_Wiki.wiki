@@ -94,3 +94,8 @@ Informateur originaire du Maroc, Cypher est un véritable réseau de surveillanc
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/killjoy.png]]'''SENTINEL'''
 
 Le génie à l'allemande. Killjoy assure le contrôle facile du terrain grâce à son armée d'inventions. Si son équipement ne suffit pas à arrêter l'ennemi, ce sont les entraves de ses robots qui en feront du menu fretin.
+
+==Chamber==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/chamber.png]]'''SENTINEL'''
+
+Aussi classe que bien équipé, le concepteur d'armes Chamber repousse les assaillants avec une précision mortelle. Il met à profit son arsenal bien particulier pour tenir sa position et éliminer les ennemis de loin en prévoyant une solution aux défis posés par chaque stratégie.
