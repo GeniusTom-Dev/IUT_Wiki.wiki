@@ -5,9 +5,9 @@ Chaque arme à ses propres caractéristique :
 {|
  |+ Liste des Armes
  |-
- |[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/ascent.png]]|| COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
+ |Arme || Type || Dégat dans la tête || Autre dégats||
  |-
- | RAZE ||  PACK EXPLOSIF || GRENADE GIGOGNE||BOUM BOT||
+ | [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ares.png]] ||  Machine Gun || 72 || 30 ||
  |-
  |BREACH||POINT D'IGNITION||LIGNE DE FRACTURE||RÉPLIQUE||
  |-
