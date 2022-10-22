@@ -56,4 +56,4 @@ KAY/O est une machine de guerre conçue dans un but précis : neutraliser les ra
 Originaire de Turquie, la chasseuse de primes Fade utilise le pouvoir des cauchemars pour s'emparer des secrets ennemis. Elle traque ses cibles et révèle leurs plus grandes peurs pour mieux les briser dans l'obscurité.
 
 ==Omen==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/breach.png]]'''CONTROLEUR'''
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/omen.png]]'''CONTROLEUR'''
