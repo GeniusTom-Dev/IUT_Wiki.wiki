@@ -1,4 +1,4 @@
-=== Voici toutes les armes de Valorant ===
+''' Voici toutes les armes de Valorant '''
 
 {|
  |+ Chaque arme à ses propres caractéristique :
