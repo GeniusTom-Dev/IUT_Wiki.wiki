@@ -5,7 +5,7 @@ Chaque arme à ses propres caractéristique :
 {|
  |+ Liste des Armes
  |-
- |JETT || COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
+ |[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/ascent.png]]|| COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
  |-
  | RAZE ||  PACK EXPLOSIF || GRENADE GIGOGNE||BOUM BOT||
  |-
