@@ -57,3 +57,23 @@ Originaire de Turquie, la chasseuse de primes Fade utilise le pouvoir des cauche
 
 ==Omen==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/omen.png]]'''CONTROLEUR'''
+
+Véritable fantôme d'un souvenir, Omen chasse dans les ténèbres. Il aveugle les ennemis, se téléporte d'un bout à l'autre du champ de bataille et laisse la peur se répandre parmi ses adversaires qui se demandent qui sera sa prochaine victime
+
+==Brimstone==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/brimstone.png]]'''CONTROLEUR'''
+
+Tout droit venu des États-Unis d'Amérique, Brimstone possède un arsenal orbital qui permet à son escouade de toujours avoir l'avantage. La précision et la portée de ses compétences utilitaires font de lui un commandant sans égal sur le terrain.
+
+==Omen==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/omen.png]]'''CONTROLEUR'''
+
+
+
+==Omen==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/omen.png]]'''CONTROLEUR'''
+
+
+
+==Omen==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/omen.png]]'''CONTROLEUR'''
