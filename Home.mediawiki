@@ -11,5 +11,5 @@ L'élimination de tous les membres de l'équipe adverse entraine également une 
 
 Il existe 20 agents différent ayant leurs particularités et compétences différentes que vous pouvez retrouver sur la page [[Agents|Liste des agents]]
 
-Les parties se jouent sur 8 cartes différentes qui sont trouvables a la page [[Cartes|Maps]]
+Les parties se jouent sur 8 cartes différentes qui sont trouvables a la page [[Maps|cartes]]
 
