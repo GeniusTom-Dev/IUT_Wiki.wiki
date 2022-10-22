@@ -3,4 +3,6 @@
 ==Astra==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/astra.png]]
 
-coucou
+DUELLISTE
+// BIOGRAPHIE
+Représentante de sa patrie, la Corée du Sud, Jett dispose d'un style de combat basé sur l'agilité et l'esquive, qui lui permet de prendre des risques qu'elle seule peut se permettre de prendre. Elle tourne autour des affrontements et découpe ses ennemis avant même qu'ils ne s'en rendent compte.
