@@ -35,6 +35,11 @@ Cette carte est la seul à posséder 3 site avec une grand enjeu de verticalité
 Sur chacun des sites, des tyroliennes sont disponibles pour dynamiser vos attaques.
 
 ==Perl==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/pear,.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/pearl.png]]
 
 Pearl est une grande carte avec beaucoup de petit chemin pour éviter les ennemies. C'et un petit Labyrinthe.
+
+==Split==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/split.png]]
+
+Split est une carte morte, anciennement joué dans tous les modes de jeux, elle se fit retirer lors de la sortie de la carte Pearl.
