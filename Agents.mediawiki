@@ -10,12 +10,23 @@ Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences
  |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
  |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+ | BRIMSTONE||  BOMBE INCENDIAIRE || FRAPPE FUMIGÈNE||BALISE STIMULANTE||
  |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+ | PHEONIX|| BALLE COURBE|| MAINS BRÛLANTES||BRASIER||
  |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+ | SAGE|| ORBE DE LENTEUR|| ORBE DE SOIN||ORBE BARRIÈRE||
  |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
-
+ |  SOVA||  ÉLECTROFLÈCHE ||  FLÈCHE DE RECONNAISSANCE||DRONE RAPACE||
+ |-
+ |  ||   ||   ||   ||
+ |-
+ |  ||   ||   ||   ||
+ |-
+ |  ||   ||   ||   ||
+ |-
+ |  ||   ||   ||   ||
+ |-
+ |  ||   ||   ||   ||
+ |-
+ |  ||   ||   ||   ||
  |}
