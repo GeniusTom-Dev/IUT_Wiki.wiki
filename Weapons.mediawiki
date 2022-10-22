@@ -1,9 +1,7 @@
 === Voici toutes les armes de Valorant ===
 
-Chaque arme à ses propres caractéristique :
-
 {|
- |+ Liste des Armes
+ |+ Chaque arme à ses propres caractéristique :
  |-
  | Nom de l'arme || Photo || Type || Dégat dans la tête || Dégats dans le corps||
  |-
