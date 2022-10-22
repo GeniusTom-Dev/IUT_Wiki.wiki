@@ -1,17 +1,40 @@
 === Voici toutes les maps de Valorant ===
 
+Sur Valorant Chaque carte à sa particularité et les voici !
+
 ==Ascent==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/ascent.png]]
-Cette map possède 2 sites sur lesquelles ont peut poser le spike.
 
-Chaque site à trois entrées dont 1 fermable par une porte destructible.
-
-Elle possède également un très grand espace de combat entre les deux site appeler "mid"
+Sur Ascent, des portes fermables destructible sont disponible.
 
 ==Bind==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/bind.png]]
-Cette map possède 2 sites sur lesquelles ont peut poser le spike.
 
-Chaque site à quatre entrées.
+Elle possède également deux téléporteurs pour aller au site opposé !
 
-Elle possède également deux téléporteurs pour aller à l'autre site mais attention ! Le bruit qu'elle produit peut attirer les ennemies.
+Attention le bruit que la téléportation produit peut attirer les ennemies.
+
+==Breeze==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/breeze.png]]
+
+Breeze possède un tube, reliant les deux spawn, elle peut permettre d'accéder au deux spawn, au milieu de la carte et une porte ouvrable non destructible vous permet d'accéder sur le site A
+
+==Fracture==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/fracture.png]]
+
+La particularité de cette carte est ses deux tyroliennes en milieu de carte pour prendre les ennemies à revers.
+
+==Haven==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/haven.png]]
+
+Cette carte est la seul à posséder 3 site avec une grand enjeu de verticalité du à ses spots en hauteur !
+
+==IceBox==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/icebox.png]]
+
+Sur chacun des sites, des tyroliennes sont disponibles pour dynamiser vos attaques.
+
+==Perl==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/pear,.png]]
+
+Pearl est une grande carte avec beaucoup de petit chemin pour éviter les ennemies. C'et un petit Labyrinthe.
