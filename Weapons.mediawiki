@@ -5,43 +5,40 @@ Chaque arme à ses propres caractéristique :
 {|
  |+ Liste des Armes
  |-
- |Arme || Type || Dégat dans la tête || Autre dégats||
+ | Nom de l'arme || Photo || Type || Dégat dans la tête || Dégats dans le corps||
  |-
- | [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ares.png]] ||  Machine Gun || 72 || 30 ||
+ |  Classic || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/classic.png]] ||  Arme de point || 78 || 26 ||
  |-
- |BREACH||POINT D'IGNITION||LIGNE DE FRACTURE||RÉPLIQUE||
+ |  Shorty || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/shorty.png]] ||  Arme de point || 24 || 12 ||
  |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+ |  Frenzy || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/frenzy.png]] ||  Arme de point || 78 || 26 ||
  |-
- | BRIMSTONE||  BOMBE INCENDIAIRE || FRAPPE FUMIGÈNE||BALISE STIMULANTE||
+ |  Ghost || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ghost.png]] ||  Arme de point || 105 || 30 ||
  |-
- | PHEONIX|| BALLE COURBE|| MAINS BRÛLANTES||BRASIER||
+ |  Sheriff || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/sheriff.png]] ||  Arme de point || 159 || 55 ||
  |-
- | SAGE|| ORBE DE LENTEUR|| ORBE DE SOIN||ORBE BARRIÈRE||
+ |  Stinger || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/stinger.png]] ||  Mitrallette || 67 || 27 ||
  |-
- |  SOVA||  ÉLECTROFLÈCHE ||  FLÈCHE DE RECONNAISSANCE||DRONE RAPACE||
+ |  Spectre || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/spectre.png]] ||  Mitrallette || 78 || 26 ||
  |-
- | VIPER ||  NUAGE DE POISON  || ÉCRAN TOXIQUE  || MORSURE DU SERPENT  ||
+ |  Bucky || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/bucky.png]] ||  Shotguns || 40 || 20 ||
  |-
- | CYPHER  ||  CYBERCAGE || CAMÉRA ESPIONNE  ||  FIL DE DÉTENTE ||
+ |  Judge || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/judge.png]] ||  Shotguns || 34 || 17 ||
  |-
- | REYNA ||  DÉVORATION || REBUFFADE  ||  ŒILLADE ||
+ |  Bulldog || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/bulldog.png]] ||  Fusil || 115 || 35 ||
  |-
- | KILLJOY ||  BOT-ALARME || TOURELLE  ||  ESSAIM DE NANITES  ||
+ |  Guardian || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/guardian.png]] ||  Fusil || 195 || 65 ||
  |-
- | SKYE ||  ÉCLAIREUR  ||   GUIDE ÉCLATANT || REVITALISATION  ||
+ |  Phantom || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/phantom.png]] ||  Fusil || 156 || 39 ||
  |-
- | YORU ||  ANGLE MORT || VISITE SURPRISE  ||  FEINTE ||
+ |  Vandal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/vandal.png]] ||  Fusil || 160 || 40 ||
  |-
- | ASTRA || IMPULSION NOVA  || NÉBULEUSE  || PUITS DE GRAVITÉ  ||
+ |  Marshal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/marshal.png]] ||  Sniper || 202 || 101 ||
  |-
- | KAY/O || MÉMOIRE/FLASH  || POINT/ZÉRO  ||   FRAG/MENT ||
+ |  Operator || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/operator.png]] ||  Sniper || 255 || 150 ||
  |-
- | CHAMBER ||  CHASSEUR DE TÊTES  || RENDEZ-VOUS  ||  MARQUE DÉPOSÉE ||
+ |  Ares || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ares.png]] ||  Mitrailleuses || 72 || 30 ||
  |-
- | NEON ||  ÉCLAIR RELAIS ||  VITESSE SUPÉRIEURE || VOIE RAPIDE  ||
+ |  Odin || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/odin.png]] ||  Mitrailleuses || 95 || 38 ||
  |-
- | FADE || CAPTURE || HANTEUR  || RÔDEUR   ||
- |-
- | HARBOUR || MARÉE HAUTE  ||  DÔME AQUEUX  || CASCADE  ||
  |}
