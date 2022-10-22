@@ -2,8 +2,16 @@
 
 ==Ascent==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/ascent.png]]
-Cette map possède 2 sites sur lesquelles ont peut poser le spike (spike étant le nom de la bombe dans Valorant)
+Cette map possède 2 sites sur lesquelles ont peut poser le spike.
 
 Chaque site à trois entrées dont 1 fermable par une porte destructible.
 
 Elle possède également un très grand espace de combat entre les deux site appeler "mid"
+
+==Bind==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/bind.png]]
+Cette map possède 2 sites sur lesquelles ont peut poser le spike.
+
+Chaque site à quatre entrées.
+
+Elle possède également deux téléporteurs pour aller à l'autre site mais attention ! Le bruit qu'elle produit peut attirer les ennemies.
