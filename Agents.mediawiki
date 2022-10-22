@@ -1,4 +1,4 @@
-===Voici tous les agents disponibles actuellement sur Valorant===
+'''Voici tous les agents disponibles actuellement sur Valorant'''
 
 ==Jett==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/jett.png]] '''DUELLISTE''' 
