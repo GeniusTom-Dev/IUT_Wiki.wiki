@@ -1,6 +1,6 @@
 Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences qu'il doit acheter pendant la partie pour les utiliser.
 {|
- |+ Titre
+ |+ Liste des Agents
  |-
  |JETT || COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
  |-
