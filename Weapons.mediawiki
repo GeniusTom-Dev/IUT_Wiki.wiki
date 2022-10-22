@@ -33,12 +33,12 @@ Chaque arme à ses propres caractéristique :
  |-
  |  Vandal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/vandal.png]] ||  Fusil || 160 || 40 ||
  |-
- |  Marshal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/marshal.png]] ||  Sniper || 202 || 101 ||
- |-
- |  Operator || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/operator.png]] ||  Sniper || 255 || 150 ||
- |-
  |  Ares || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ares.png]] ||  Mitrailleuses || 72 || 30 ||
  |-
  |  Odin || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/odin.png]] ||  Mitrailleuses || 95 || 38 ||
+ |-
+ |  Marshal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/marshal.png]] ||  Sniper || 202 || 101 ||
+ |-
+ |  Operator || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/operator.png]] ||  Sniper || 255 || 150 ||
  |-
  |}
