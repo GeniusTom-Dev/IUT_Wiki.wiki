@@ -1,44 +1,4 @@
-Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences qu'il doit acheter pendant la partie pour les utiliser.
-{|
- |+ Liste des Agents
- |-
- |JETT || COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
- |-
- | RAZE ||  PACK EXPLOSIF || GRENADE GIGOGNE||BOUM BOT||
- |-
- |BREACH||POINT D'IGNITION||LIGNE DE FRACTURE||RÉPLIQUE||
- |-
- | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
- |-
- | BRIMSTONE||  BOMBE INCENDIAIRE || FRAPPE FUMIGÈNE||BALISE STIMULANTE||
- |-
- | PHEONIX|| BALLE COURBE|| MAINS BRÛLANTES||BRASIER||
- |-
- | SAGE|| ORBE DE LENTEUR|| ORBE DE SOIN||ORBE BARRIÈRE||
- |-
- |  SOVA||  ÉLECTROFLÈCHE ||  FLÈCHE DE RECONNAISSANCE||DRONE RAPACE||
- |-
- | VIPER ||  NUAGE DE POISON  || ÉCRAN TOXIQUE  || MORSURE DU SERPENT  ||
- |-
- | CYPHER  ||  CYBERCAGE || CAMÉRA ESPIONNE  ||  FIL DE DÉTENTE ||
- |-
- | REYNA ||  DÉVORATION || REBUFFADE  ||  ŒILLADE ||
- |-
- | KILLJOY ||  BOT-ALARME || TOURELLE  ||  ESSAIM DE NANITES  ||
- |-
- | SKYE ||  ÉCLAIREUR  ||   GUIDE ÉCLATANT || REVITALISATION  ||
- |-
- | YORU ||  ANGLE MORT || VISITE SURPRISE  ||  FEINTE ||
- |-
- | ASTRA || IMPULSION NOVA  || NÉBULEUSE  || PUITS DE GRAVITÉ  ||
- |-
- | KAY/O || MÉMOIRE/FLASH  || POINT/ZÉRO  ||   FRAG/MENT ||
- |-
- | CHAMBER ||  CHASSEUR DE TÊTES  || RENDEZ-VOUS  ||  MARQUE DÉPOSÉE ||
- |-
- | NEON ||  ÉCLAIR RELAIS ||  VITESSE SUPÉRIEURE || VOIE RAPIDE  ||
- |-
- | FADE || CAPTURE || HANTEUR  || RÔDEUR   ||
- |-
- | HARBOUR || MARÉE HAUTE  ||  DÔME AQUEUX  || CASCADE  ||
- |}
+=== Voici tous les agents disponibles actuellement sur Valorant ===
+
+==Astra==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/astra.png]]
