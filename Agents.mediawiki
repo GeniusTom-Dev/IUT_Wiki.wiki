@@ -10,7 +10,7 @@ Représentante de sa patrie, la Corée du Sud, Jett dispose d'un style de combat
 
 Armée de sa personnalité et de sa grosse artillerie, Raze fait une entrée explosive depuis le Brésil. Grâce à sa force brute, elle excelle à débusquer les ennemis retranchés et à faire le ménage dans les espaces étroits, le tout avec une bonne dose de « boum ».
 
-==Pheonix==
+==Phoenix==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/phoenix.png]] '''DUELLISTE'''
 
 En provenance du Royaume-Uni, Phoenix illumine le champ de bataille avec ses pouvoirs astraux et son style de combat flamboyant. Peu importe que les renforts arrivent ou non, il fonce au combat quand il le décide.
