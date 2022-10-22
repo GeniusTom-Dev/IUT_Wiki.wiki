@@ -1,7 +1,7 @@
 {|
  |+ Titre
  |-
- ! !!|Titre col. A !!| Titre col. B !!| Titre col. C||
+ |Titre col. A || Titre col. B || Titre col. C||
  |-
  ! scope="row" | Titre ligne 1
  | Donnée 1A || Donnée 1B || Donnée 1C||
