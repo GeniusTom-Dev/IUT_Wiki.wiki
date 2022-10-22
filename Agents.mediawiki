@@ -1,11 +1,24 @@
+Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences qu'il doit acheter pendant la partie pour les utiliser.
 {|
  |+ Titre
  |-
- |Titre col. A || Titre col. B || Titre col. C||
+ |JETT || COURANT ASCENDANT ||  VENT ARRIÈRE||AVERSE||
  |-
- | Donnée 1A || Donnée 1B || Donnée 1C||
+ | RAZE ||  PACK EXPLOSIF || GRENADE GIGOGNE||BOUM BOT||
  |-
- | Donnée 2A || Donnée 2B || Donnée 2C||
+ |BREACH||POINT D'IGNITION||LIGNE DE FRACTURE||RÉPLIQUE||
  |-
- | Donnée 3A || Donnée 3B || Donnée 3C||
+ | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+|-
+ | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+
+|-
+ | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+
+|-
+ | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+
+|-
+ | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
+
  |}
