@@ -9,16 +9,13 @@ Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences
  |BREACH||POINT D'IGNITION||LIGNE DE FRACTURE||RÉPLIQUE||
  |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
-|-
+ |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
-
-|-
+ |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
-
-|-
+ |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
-
-|-
+ |-
  | OMEN|| PARANOÏA || VOILE SOMBRE||VOIE DES OMBRES||
 
  |}
