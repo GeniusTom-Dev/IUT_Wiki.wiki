@@ -18,15 +18,27 @@ Voici un tableau présentant le nom de chaque agent ainsi que ces 3 compétences
  |-
  |  SOVA||  ÉLECTROFLÈCHE ||  FLÈCHE DE RECONNAISSANCE||DRONE RAPACE||
  |-
- |  ||   ||   ||   ||
+ | VIPER ||  NUAGE DE POISON  || ÉCRAN TOXIQUE  || MORSURE DU SERPENT  ||
  |-
- |  ||   ||   ||   ||
+ | CYPHER  ||  CYBERCAGE || CAMÉRA ESPIONNE  ||  FIL DE DÉTENTE ||
  |-
- |  ||   ||   ||   ||
+ | REYNA ||  DÉVORATION || REBUFFADE  ||  ŒILLADE ||
  |-
- |  ||   ||   ||   ||
+ | KILLJOY ||  BOT-ALARME || TOURELLE  ||  ESSAIM DE NANITES  ||
  |-
- |  ||   ||   ||   ||
+ | SKYE ||  ÉCLAIREUR  ||   GUIDE ÉCLATANT || REVITALISATION  ||
  |-
- |  ||   ||   ||   ||
+ | YORU ||  ANGLE MORT || VISITE SURPRISE  ||  FEINTE ||
+ |-
+ | ASTRA || IMPULSION NOVA  || NÉBULEUSE  || PUITS DE GRAVITÉ  ||
+ |-
+ | KAY/O || MÉMOIRE/FLASH  || POINT/ZÉRO  ||   FRAG/MENT ||
+ |-
+ | CHAMBER ||  CHASSEUR DE TÊTES  || RENDEZ-VOUS  ||  MARQUE DÉPOSÉE ||
+ |-
+ | NEON ||  ÉCLAIR RELAIS ||  VITESSE SUPÉRIEURE || VOIE RAPIDE  ||
+ |-
+ | FADE || CAPTURE || HANTEUR  || RÔDEUR   ||
+ |-
+ | HARBOUR || MARÉE HAUTE  ||  DÔME AQUEUX  || CASCADE  ||
  |}
