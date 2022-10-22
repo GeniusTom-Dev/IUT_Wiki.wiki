@@ -1,8 +1,15 @@
 === Voici tous les agents disponibles actuellement sur Valorant ===
 
-==Astra==
+==Jett==
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/jett.png]]
 
 '''DUELLISTE'''
 
 Représentante de sa patrie, la Corée du Sud, Jett dispose d'un style de combat basé sur l'agilité et l'esquive, qui lui permet de prendre des risques qu'elle seule peut se permettre de prendre. Elle tourne autour des affrontements et découpe ses ennemis avant même qu'ils ne s'en rendent compte.
+
+
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/jett.png]]
+'''DUELLISTE'''
+
+// BIOGRAPHIE
+Armée de sa personnalité et de sa grosse artillerie, Raze fait une entrée explosive depuis le Brésil. Grâce à sa force brute, elle excelle à débusquer les ennemis retranchés et à faire le ménage dans les espaces étroits, le tout avec une bonne dose de « boum ».
