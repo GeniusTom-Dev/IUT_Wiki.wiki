@@ -29,3 +29,31 @@ Le Japonais Yoru perce des trous dans la réalité pour s'infiltrer derrière le
 [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/neon.png]]'''DUELLISTE'''
 
 L'agent philippin, Neon, s'élance vers l'avant à une vitesse fulgurante, libérant de grosses décharges de radiance biomagnétique générées frénétiquement par son corps. Elle se lance à la poursuite des ennemis qui n'ont pas le temps de s'y préparer et les élimine aussi vite que l'éclair.
+
+==Breach==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/breach.png]]'''INITIATEUR'''
+
+Breach, le Suédois bionique, tire de puissantes décharges cinétiques pour ouvrir un chemin en territoire ennemi. Grâce aux dégâts et aux diversions ainsi provoqués, aucun combat n'est jamais en sa défaveur.
+
+==Sova==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/sova.png]]'''INITIATEUR'''
+
+Né dans l'hiver éternel de la toundra russe, Sova traque, trouve et élimine ses ennemis avec une efficacité et une précision redoutables. Ses incroyables talents d'éclaireur et son arc personnalisé lui garantissent que sa cible ne fuira jamais très longtemps.
+
+==Skye==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/Skye.png]]'''INITIATEUR'''
+
+Originaire d'Australie, Skye et sa bande de bêtes sauvages ouvrent la voie à travers les territoires hostiles. Grâce à ses créations qui entravent l'ennemi et à sa faculté à soigner les autres, l'équipe est plus forte et plus en sécurité quand elle compte Skye dans ses rangs.
+
+==KAY/O==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/kayo.png]]'''INITIATEUR'''
+
+KAY/O est une machine de guerre conçue dans un but précis : neutraliser les radiants. La neutralisation des compétences ennemies réduit les possibilités de riposte des adversaires, ce qui confère un avantage décisif à son équipe.
+
+==Fade==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/fade.png]]'''INITIATEUR'''
+
+Originaire de Turquie, la chasseuse de primes Fade utilise le pouvoir des cauchemars pour s'emparer des secrets ennemis. Elle traque ses cibles et révèle leurs plus grandes peurs pour mieux les briser dans l'obscurité.
+
+==Omen==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/breach.png]]'''CONTROLEUR'''
