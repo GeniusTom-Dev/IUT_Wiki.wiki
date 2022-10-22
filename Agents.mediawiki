@@ -75,8 +75,8 @@ Viper est une chimiste américaine qui déploie un arsenal d'appareils toxiques 
 
 L'agent ghanéen Astra canalise les énergies du cosmos pour façonner le champ de bataille à sa convenance. Avec une maîtrise complète de sa forme astrale et un talent pour la planification stratégique, elle a toujours une large avance sur ses ennemis.
 
-==Harbour==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/harbour.png]]'''CONTROLEUR'''
+==Harbor==
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/agent/harbor.png]]'''CONTROLEUR'''
 
 Venu de la côte indienne, Harbor déferle sur le terrain grâce à une technologie antique qui lui permet de contrôler l'eau. Il déchaîne des torrents bouillonnants et de terribles lames d'eau pour protéger ses alliés et noyer ses adversaires.
 
