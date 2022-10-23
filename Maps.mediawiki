@@ -3,43 +3,43 @@
 Sur Valorant Chaque carte à sa particularité et les voici !
 
 ==Ascent==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/ascent.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/ascent.png]]
 
 Sur Ascent, des portes fermables destructibles sont disponible.
 
 ==Bind==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/bind.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/bind.png]]
 
 Elle possède deux téléporteurs pour aller d'un site à l'autre ! 
 
 Attention le bruit que la téléportation produit peut attirer les ennemis.
 
 ==Breeze==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/breeze.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/breeze.png]]
 
 Breeze possède un tube, reliant les deux spawn, elle peut permettre d'accéder au deux, au milieu de la carte et une porte ouvrable non destructible vous permet d'accéder sur le site A
 
 ==Fracture==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/fracture.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/fracture.png]]
 
 La particularité de cette carte est la présence de deux tyroliennes en milieu de carte pour prendre les ennemies à revers.
 
 ==Haven==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/haven.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/haven.png]]
 
 Cette carte est la seule à posséder 3 sites avec un grand enjeu de verticalité dû à ses spots en hauteur !
 
 ==IceBox==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/icebox.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/icebox.png]]
 
 Sur chacun des sites, des tyroliennes sont disponibles pour dynamiser vos attaques.
 
 ==Perl==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/pearl.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/pearl.png]]
 
 Pearl est une grande carte avec beaucoup de petit chemin pour éviter les ennemis. C'et un petit Labyrinthe.
 
 ==Split==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/map/split.png]]
+[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/map/split.png]]
 
 Split est une carte morte, anciennement jouée dans tous les modes de jeu, elle se fit retirer lors de la sortie de la carte Pearl.
