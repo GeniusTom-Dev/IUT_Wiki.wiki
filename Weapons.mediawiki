@@ -5,38 +5,38 @@
  |-
  | Nom de l'arme || Photo || Type || Dégat dans la tête || Dégats dans le corps||
  |-
- |  Classic || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/classic.png]] ||  Arme de point || 78 || 26 ||
+ |  Classic || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/classic.png]] ||  Arme de point || 78 || 26 ||
  |-
- |  Shorty || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/shorty.png]] ||  Arme de point || 24 || 12 ||
+ |  Shorty || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/shorty.png]] ||  Arme de point || 24 || 12 ||
  |-
- |  Frenzy || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/frenzy.png]] ||  Arme de point || 78 || 26 ||
+ |  Frenzy || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/frenzy.png]] ||  Arme de point || 78 || 26 ||
  |-
- |  Ghost || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ghost.png]] ||  Arme de point || 105 || 30 ||
+ |  Ghost || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/ghost.png]] ||  Arme de point || 105 || 30 ||
  |-
- |  Sheriff || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/sheriff.png]] ||  Arme de point || 159 || 55 ||
+ |  Sheriff || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/sheriff.png]] ||  Arme de point || 159 || 55 ||
  |-
- |  Stinger || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/stinger.png]] ||  Mitrallette || 67 || 27 ||
+ |  Stinger || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/stinger.png]] ||  Mitrallette || 67 || 27 ||
  |-
- |  Spectre || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/spectre.png]] ||  Mitrallette || 78 || 26 ||
+ |  Spectre || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/spectre.png]] ||  Mitrallette || 78 || 26 ||
  |-
- |  Bucky || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/bucky.png]] ||  Shotguns || 40 || 20 ||
+ |  Bucky || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/bucky.png]] ||  Shotguns || 40 || 20 ||
  |-
- |  Judge || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/judge.png]] ||  Shotguns || 34 || 17 ||
+ |  Judge || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/judge.png]] ||  Shotguns || 34 || 17 ||
  |-
- |  Bulldog || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/bulldog.png]] ||  Fusil || 115 || 35 ||
+ |  Bulldog || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/bulldog.png]] ||  Fusil || 115 || 35 ||
  |-
- |  Guardian || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/guardian.png]] ||  Fusil || 195 || 65 ||
+ |  Guardian || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/guardian.png]] ||  Fusil || 195 || 65 ||
  |-
- |  Phantom || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/phantom.png]] ||  Fusil || 156 || 39 ||
+ |  Phantom || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/phantom.png]] ||  Fusil || 156 || 39 ||
  |-
- |  Vandal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/vandal.png]] ||  Fusil || 160 || 40 ||
+ |  Vandal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/vandal.png]] ||  Fusil || 160 || 40 ||
  |-
- |  Ares || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/ares.png]] ||  Mitrailleuses || 72 || 30 ||
+ |  Ares || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/ares.png]] ||  Mitrailleuses || 72 || 30 ||
  |-
- |  Odin || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/odin.png]] ||  Mitrailleuses || 95 || 38 ||
+ |  Odin || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/odin.png]] ||  Mitrailleuses || 95 || 38 ||
  |-
- |  Marshal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/marshal.png]] ||  Sniper || 202 || 101 ||
+ |  Marshal || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/marshal.png]] ||  Sniper || 202 || 101 ||
  |-
- |  Operator || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/weapons/operator.png]] ||  Sniper || 255 || 150 ||
+ |  Operator || [[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/wiki_github/weapons/operator.png]] ||  Sniper || 255 || 150 ||
  |-
  |}
