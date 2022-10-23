@@ -1,6 +1,6 @@
 
 ==Bienvenue dans le Guide Valorant !==
-[[https://github.com/GeniusTom-Dev/wiki_valorant/blob/main/assets/valorant.jpg]]
+[[https://github.com/GeniusTom-Dev/IUT_Wiki/blob/main/assets/wiki_github/valorant.png]]
 
 ==Présentation==
 Dans le mode de jeu principal, deux équipes de cinq joueurs s'affrontent et les agents utilisent un système économique pour acheter des utilitaires et des armes. 
